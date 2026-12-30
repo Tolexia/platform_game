@@ -1,0 +1,12 @@
+{
+  "name": "newtons-worst-nightmare",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A 2D platformer about falling the wrong way. No dependency, no build step.",
+  "scripts": {
+    "test": "node --test --test-concurrency=2 \"test/*.test.js\"",
+    "solve": "node tools/solve.js",
+    "start": "python3 -m http.server 4870 --bind 127.0.0.1"
+  }
+}
